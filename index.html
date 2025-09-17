@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="https://aframe.io/releases/1.7.0/aframe.min.js"></script>
+    </head>
+    <body>
+        <a-scene>
+            <a-camera><a-cursor fuse="true" fuse-timeout="5000"></a-cursor></a-camera>
+        <a-box
+            position="0 1 -10"
+            color="green"
+            depth="2"
+            height="2"
+            width="2"
+            animation="
+                property: rotation;
+                from: 0 0 0;
+                to: 0 360 0;
+                dur: 1000;
+                easing: linear;
+                loop: true;
+                startEvents:click;
+                "
+                
+                animation__2="
+                property:scale;
+                from: 0 1 -5;
+                to:3 3 3; 
+                loop:false;
+                startEvents:click;
+                "></a-box>
+                <a-sphere
+                radius="2"
+                position="2 2 4"
+                color="purple"
+                animation="
+                property: position;
+                startEvents:click;
+                from:3 2 3;
+                to:3 3 3;
+                loop:true;
+                dur:200;
+                "
+                animation__2=" 
+                  startEvents:click;
+                 property: color;
+                from: rgb(0, 0, 0);
+                to: rgb(150, 150, 150);
+                dur: 3000;
+                loop: true;
+                
+                easing:linear;
+                dir: 2000;
+                "
+                
+                
+                
+                ></a-sphere>
+            
+       
+        </a-scene>
+    </body>
+</html>
